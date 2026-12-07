@@ -39,7 +39,7 @@ canvas#c{position:fixed;inset:0;width:100%;height:100%;display:block}
 @keyframes ping{0%{opacity:0;transform:translate(-50%,-30%) scale(.8)}15%{opacity:1;transform:translate(-50%,-50%) scale(1.05)}100%{opacity:0;transform:translate(-50%,-90%) scale(1)}}
 #joy{position:fixed;left:0;bottom:0;width:60%;height:70%;pointer-events:auto;touch-action:none}
 #base{position:fixed;width:120px;height:120px;margin:-60px 0 0 -60px;border-radius:50%;border:2px solid rgba(255,214,150,.25);background:rgba(10,12,18,.35);pointer-events:none;display:none}
-#pad{position:fixed;left:max(14px,env(safe-area-inset-left));bottom:max(18px,env(safe-area-inset-bottom));display:grid;grid-template:'. u .' 66px 'l . r' 66px '. d .' 66px/66px 66px 66px;gap:4px;touch-action:none}
+#pad{position:fixed;left:50%;transform:translateX(-50%);bottom:max(18px,env(safe-area-inset-bottom));display:grid;grid-template:'. u .' 66px 'l . r' 66px '. d .' 66px/66px 66px 66px;gap:4px;touch-action:none}
 #pad button{width:66px;height:66px;border-radius:18px;border:2px solid rgba(255,214,150,.35);background:rgba(10,12,18,.55);color:#ffd98f;font-size:24px;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;padding:0}
 #pad button.on{background:rgba(255,196,107,.45);color:#fff}
 #knob{position:absolute;left:50%;top:50%;width:52px;height:52px;margin:-26px 0 0 -26px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#ffe2a8,#d98a2b);box-shadow:0 0 18px rgba(255,180,90,.5)}
@@ -65,6 +65,7 @@ canvas#c{position:fixed;inset:0;width:100%;height:100%;display:block}
 #stats{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;font-size:15px}
 #stats b{display:block;font-size:24px;color:#fff}
 @media(max-width:600px){#msg{width:calc(100% - 28px);top:128px;font-size:16px}#goal{top:80px}}
+@media(max-width:560px){#idea{bottom:calc(max(18px,env(safe-area-inset-bottom)) + 150px);width:76px;height:76px}}
 @media(prefers-reduced-motion:reduce){#grain{animation:none}}
 </style>
 </head>
